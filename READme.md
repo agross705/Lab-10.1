@@ -33,52 +33,40 @@ Upon successful completion of this lab, you will be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
 ### Links
 
-- Assignment URL: (https://your-assignment-url.com)
-- GitHub URL: (https://your-github-url.com)
-- Live Site URL: (https://your-live-url.com)
+- Assignment URL: https://ps-lms.vercel.app/curriculum/se/416/lab-1#advanced-features
+- GitHub URL: https://github.com/agross705/Lab-10.1
 
 ## My process
 
-
+- Created core counter functionality
+- Added history tracking
+- Included auto-save functionality
+- Affixed keyboard event listeners
+- Implemented reset mechanism
+- Built on step input
 
 ### Built with
 
-- 
-- 
-- 
+- useState
+- useEffect
+- React
 
 ### Questions
 
-1. 
-- 
-
-2. 
-- 
-
-3. 
-- 
-
 ### What I learned
-
-- 
-- 
-- 
 
 ### Continued development
 
-- 
-- 
-- 
+- Add CSS styling
+- Break down each feature into smaller pieces using multiple components
 
 ### Useful resources
 
 - MDN | https://developer.mozilla.org/en-US/
-- WEBSITE NAME | URL
-- WEBSITE NAME | URL
+- Zoom Cloud Recordings | Feb 19, 2026 2025-RTT-74 Class Meeting | Timestamp: 00:21:03
+- Mod-10-Module-416 Lesson-1 useState & useEffect.md (notes)
 
 ## Author
 
@@ -86,4 +74,4 @@ Upon successful completion of this lab, you will be able to:
 
 ## Acknowledgments
 
-
+Quinn Shannon
